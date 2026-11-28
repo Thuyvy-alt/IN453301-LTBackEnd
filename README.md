@@ -1,4 +1,4 @@
-# IN4533 – Bài tập 02: EduHub mini — Cơ sở dữ liệu PostgreSQL và REST API
+# IN453301 – Bài tập 02: EduHub mini — Cơ sở dữ liệu PostgreSQL và REST API
 
 ## Thông tin sinh viên
 

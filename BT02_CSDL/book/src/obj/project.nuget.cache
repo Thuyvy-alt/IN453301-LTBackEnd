@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "WbidRAr3qqo=",
+  "success": true,
+  "projectFilePath": "D:\\NAM_3\\Back End\\BAITAP\\book\\src\\EduHubApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nguye\\.nuget\\packages\\npgsql\\9.0.3\\npgsql.9.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

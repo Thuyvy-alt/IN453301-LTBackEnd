@@ -1,7 +1,0 @@
-﻿HTTP/1.1 409 Conflict
-Content-Type: application/problem+json
-Date: Sat, 28 Nov 2026 05:42:15 GMT
-Server: Kestrel
-Transfer-Encoding: chunked
-
-{"type":"https://eduhub.local/problems/duplicate-registration","title":"Duplicate registration","status":409,"detail":"Thành viên có mã 3 đã đăng ký khoá học có mã 2 trước đó.","instance":"/api/v1/courses/2/registrations","traceId":"00-896bbb2f40428cc8fcca1e81f85282ce-9e20a93b599efad9-00"}

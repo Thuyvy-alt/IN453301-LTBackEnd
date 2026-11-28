@@ -1,8 +1,0 @@
-﻿HTTP/1.1 201 Created
-Content-Type: application/json; charset=utf-8
-Date: Sat, 28 Nov 2026 05:42:15 GMT
-Server: Kestrel
-Location: /api/v1/courses/2/registrations/7
-Transfer-Encoding: chunked
-
-{"id":7,"memberId":3,"courseId":2,"status":"pending"}

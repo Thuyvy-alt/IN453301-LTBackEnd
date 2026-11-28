@@ -1,7 +1,0 @@
-﻿HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
-Date: Sat, 28 Nov 2026 05:42:15 GMT
-Server: Kestrel
-Transfer-Encoding: chunked
-
-{"id":7,"memberId":3,"courseId":2,"status":"confirmed"}

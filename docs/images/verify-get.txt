@@ -1,0 +1,7 @@
+﻿HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Sat, 28 Nov 2026 05:42:15 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+
+[{"id":2,"memberId":1,"fullName":"Nguyễn Văn An","email":"an.nguyen@eduhub.vn","courseId":2,"status":"pending","createdAt":"2026-11-28T05:42:06.679593+00:00"}]

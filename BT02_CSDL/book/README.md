@@ -4,7 +4,7 @@
 
 - **Họ và tên:** `NGUYỄN THÚY VY`
 - **MSSV:** `0024418327`
-- **Học phần:** Lập trình Back End (`IN4533`)
+- **Học phần:** Lập trình Back End (`IN453301`)
 - **Học kỳ:** Học kỳ 1, năm học 2026 – 2027
 
 ---
